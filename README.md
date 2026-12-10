@@ -1,6 +1,6 @@
 # Etch releases
 
-Public release files for the **Etch** desktop app — signed installers and the updater feed.
+Public release files for the **Etch** desktop app: signed installers and the updater feed.
 
 The source code lives in the private `Informal-Network/etch-app` repository. This
 repository holds release assets only; nothing here is built from this repo, and no
