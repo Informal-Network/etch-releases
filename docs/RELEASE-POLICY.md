@@ -6,11 +6,11 @@ Etch releases at any time. Nothing waits for a time gate.
 
 ## The rules
 
-1. **No time gates on cutting a release.** There is no cooldown between releases, no release window, no soak that blocks the next cut, no scheduled "release day", and no GitHub environment wait timer. When the change is reviewed and the checks are green, it can ship.
+1. **No time gates on cutting a release.** There is no cooldown between releases, no release window, no soak that blocks the next cut, no scheduled "release day", and no CI environment wait timer. When the change is reviewed and the checks are green, it can ship.
 2. **Every release goes out behind a canary.** A new release reaches a small share of installs, users or traffic first, then a wider share, then everyone. Health gates decide each advance: crashes, errors, adoption and halts. A hold inside a canary only decides how fast one release widens. It never stops the next release being cut.
 3. **The newest release takes over the canary.** When a newer release is verified, it replaces the release that was ramping and starts its own canary from the first stage. A halted release stays paused.
 4. **Fix forward.** A failed health gate halts that release at 0 % and pauses it. The fix goes out as the next release, through the same canary, at once.
-5. **Gates that are not about time stay.** Review on every PR, green required checks, signed and verified tags, crash and error gates, adoption gates and halts all still apply. Removing a time gate never removes one of these.
+5. **Gates that are not about time stay.** Review on every MR, green required checks, signed and verified tags, crash and error gates, adoption gates and halts all still apply. Removing a time gate never removes one of these.
 
 ## What this means per kind of repo
 
